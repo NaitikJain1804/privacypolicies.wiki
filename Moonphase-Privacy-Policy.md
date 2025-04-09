@@ -1,4 +1,5 @@
 1. Information We Collect
+
 Moonphase is designed to be a simple and engaging game. We collect minimal personal information. However, depending on how you use the app, we may collect the following:
 
 a. Automatically Collected Data
