@@ -56,5 +56,3 @@ We may update this Privacy Policy from time to time. Any changes will be posted 
 If you have questions or concerns about this Privacy Policy, please contact us at:
 
 📧 morgan.tadeo265@emailhub.kr
-
-Let me know if you want to mention specific tools (like Unity Analytics, Facebook SDK, etc.), or if your app doesn’t use any third-party tools—then we can simplify it even more.
